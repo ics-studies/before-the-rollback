@@ -15,7 +15,7 @@ The first case in the Possibility Archive series. This 15-20 minute vertical sli
 ## Availability
 
 - 15-20 minute English demo · offline · browser build
-- [Download the English vertical slice](https://github.com/ics-studies/before-the-rollback/releases/latest)
+- [Download the English vertical slice](https://github.com/ics-studies/before-the-rollback/releases/tag/v3.12.0-demo.1)
 - ICS game hub: <https://ics-studies.org/en/games>
 
 ## Release boundary

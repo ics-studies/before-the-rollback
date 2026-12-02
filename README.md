@@ -1,8 +1,8 @@
 # Before the Rollback
 
-**Status:** Free English vertical slice  
-**Genre:** Sci-fi adjudication narrative  
-**Studio:** Stewardship Studio / 看护者工作室
+- **Status:** Free English vertical slice
+- **Genre:** Sci-fi adjudication narrative
+- **Studio:** Stewardship Studio / 看护者工作室
 
 ![Before the Rollback gameplay](assets/screenshot-01.png)
 
